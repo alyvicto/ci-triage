@@ -1,0 +1,15 @@
+{
+  "name": "@ci-triage/evals",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "collect": "tsx collect/mine-runs.ts",
+    "snapshot": "tsx collect/snapshot.ts"
+  },
+  "dependencies": {
+    "@octokit/plugin-retry": "^8.1.1",
+    "@octokit/plugin-throttling": "^11.0.5",
+    "@octokit/rest": "^22.0.1"
+  }
+}

@@ -1,0 +1,10 @@
+node_modules/
+coverage/
+.env
+.env.*
+# Collector output (candidate lists, run stats). Raw logs never live in this repo:
+# they go to the private dataset repo (see docs/PLAN.md section 6).
+evals/out/
+# The Action's bundled dist/ will be committed later on purpose; other builds are ignored.
+dist/
+!packages/action/dist/

@@ -1,0 +1,32 @@
+{
+  "name": "ci-triage",
+  "private": true,
+  "type": "module",
+  "description": "AI triage for failed GitHub Actions runs",
+  "workspaces": [
+    "packages/*",
+    "evals"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "check": "npm run lint && npm run typecheck && npm test",
+    "collect": "npm run collect --workspace @ci-triage/evals --",
+    "snapshot": "npm run snapshot --workspace @ci-triage/evals --"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^24.19.4",
+    "eslint": "^10.15.0",
+    "globals": "^17.14.0",
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.74.0",
+    "vitest": "^5.1.2"
+  }
+}
